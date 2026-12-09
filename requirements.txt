@@ -1,0 +1,14 @@
+earthengine-api
+geemap
+pandas
+numpy
+scikit-learn
+geopandas
+rasterio
+shapely
+streamlit
+folium
+plotly
+matplotlib
+joblib
+pyarrow
